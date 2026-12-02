@@ -70,6 +70,8 @@
 <div align="center">
 
 ![Donnelly's GitHub Stats](https://github-readme-stats-six-mu-nwkp35emtw.vercel.app/api?username=donnellyCodes&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github)
+
+[![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=lorddashme)](https://github.com/LordDashMe/github-contribution-stats/)
  
 ![GitHub Streak](https://streak-stats.demolab.com?user=donnellyCodes&theme=radical&hide_border=true)
  
