@@ -81,14 +81,13 @@
  
 </div>
 
-
 ---
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=donnellyCodes&theme=radical&no-frame=false&no-bg=false&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://gitshine.com/trophy?username=donnellyCodes&theme=radical&column=6&margin-w=10&margin-h=10&no-frame=true&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
