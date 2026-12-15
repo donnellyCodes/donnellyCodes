@@ -6,12 +6,6 @@
 
 *Passionate about technology, coding, and continuous learning.*
 
-[![donnellyCodes' GitHub stats](https://gitshine.com/card/donnellyCodes)](https://gitshine.com/stats/donnellyCodes)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donnelly-amaitsa-442067279/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:donamaitsa@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/donnellyCodes?label=Followers&style=social)](https://github.com/donnellyCodes)
-
 </div>
 
 ---
@@ -33,7 +27,6 @@
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -73,8 +66,6 @@
 
 
 ![Donnelly's GitHub Stats](https://github-readme-stats-six-mu-nwkp35emtw.vercel.app/api?username=donnellyCodes&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=default)
-
-[![Contribution Stats](https://github-contribution-stats.vercel.app/api/?username=donnellyCodes)](https://github.com/donnellyCodes/github-contribution-stats/)
  
 ![GitHub Streak](https://streak-stats.demolab.com?user=donnellyCodes&theme=radical&hide_border=true)
  
@@ -119,8 +110,6 @@
 ---
 
 <div align="center">
-
-[![Profile Views](https://visitcount.itsvg.in/api?id=donnellyCodes&icon=9&color=0)](https://visitcount.itsvg.in)
 
 *"The best way to predict the future is to code it."*
 
