@@ -6,6 +6,8 @@
 
 *Passionate about technology, coding, and continuous learning.*
 
+[![donnellyCodes' GitHub stats](https://gitshine.com/card/donnellyCodes)](https://gitshine.com/stats/donnellyCodes)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donnelly-amaitsa-442067279/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:donamaitsa@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/donnellyCodes?label=Followers&style=social)](https://github.com/donnellyCodes)
