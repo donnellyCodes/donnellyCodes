@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Donnelly Amaitsa! 👋
+# Hi there, I'm Donnelly Amaitsa!
 
-### Full Stack Software Engineer · Kenya, Nairobi 🇰🇪
+### Full Stack Software Engineer · Kenya, Nairobi
 
 *Passionate about technology, coding, and continuous learning.*
 
@@ -75,27 +75,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![GitHub Trophies](https://gitshine.com/trophy?username=donnellyCodes&theme=radical&column=6&margin-w=10&margin-h=10&no-frame=true&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🔝 Top Contributed Repositories
-
-| Repository | Language | Stars |
-|---|---|---|
-| [alx-pre_course](https://github.com/donnellyCodes/alx-pre_course) | ![Shell](https://img.shields.io/badge/Shell-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) | ⭐ 1 |
-| [alx-system_engineering-devops](https://github.com/donnellyCodes/alx-system_engineering-devops) | ![Shell](https://img.shields.io/badge/Shell-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) | ⭐ 1 |
-| [alx-higher_level_programming](https://github.com/donnellyCodes/alx-higher_level_programming) | ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) | ⭐ 1 |
-| [alx-low_level_programming](https://github.com/donnellyCodes/alx-low_level_programming) | ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white) | ⭐ 1 |
-| [alx-zero_day](https://github.com/donnellyCodes/alx-zero_day) | ![Shell](https://img.shields.io/badge/Shell-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) | ⭐ 1 |
-
----
 
 ## 🌐 Connect With Me
 
